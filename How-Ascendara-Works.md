@@ -1,4 +1,3 @@
-# How Ascendara Works
 ## Overview
 Ascendara is designed to simplify the process of downloading and managing games on Windows PCs, particularly for users who are new to the platform. By organizing everything neatly and automating complex steps, Ascendara removes the hassle from game installations.
 
