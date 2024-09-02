@@ -5,7 +5,7 @@ Simply run the installer and wait for Ascendara to be installed to your computer
 then proceed anyway
 
 # First time?
-If this is your first time ever using Ascendara you will get a welcome popup. Then it will ask you to download the [Ascendara Download Blocker](https://ascendara.app/extension) chrome extension, which is highly recommended. Read more about it [here](). Then it will ask you to install game dependencies onto your computer. These dependencies include:
+If this is your first time ever using Ascendara you will get a welcome popup. Then it will ask you to download the [Ascendara Download Blocker](https://ascendara.app/extension) chrome extension, which is highly recommended. Read more about it [here](https://github.com/tagoWorks/ascendara/wiki/Ascendara-Download-Blocker). Then it will ask you to install game dependencies onto your computer. These dependencies include:
 * .NET Framework
 * DirectX
 * OpenAL
