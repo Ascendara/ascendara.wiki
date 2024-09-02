@@ -14,16 +14,32 @@ Some of Ascendara's key features include:
 ## Getting started
 **I highly recommend you to download the installer from [Ascendara's website](https://ascendara.app/) to use all of its latest features**
 ### Building the app
-1. Build the React app
+1. Clone the repository
+    ```sh
+    git clone https://github.com/tagoWorks/ascendara.git
+    ```
+
+2. Install requirements
+    ```sh
+    npm install -r
+    ```
+    
+3. Build the React app
     ```sh
     npm run build
     ```
     This will build the app in `src` into a single index, css, and js file. Look in `src/dist` for the files.
-2. In the dist, move the assets folder into the parent folder
-3. In the index.html file of the built react app, you will see "assets/index.css", and "assets/index.js". Simply remove the "assets/" leaving just the file
+
+4. In the dist, move the assets folder into the parent folder
+
+4. In the index.html file of the built react app, you will see "assets/index.css", and "assets/index.js". Simply remove the "assets/" leaving just the file
    name in the source.
-4. Move all files into the `build` directory
-5. Build the Electron app
+
+6. Move all files into the `build` directory
+
+7. In the main.js, go towards the bottom and delete `mainWindow.loadURL('http://localhost:5173/')`, and uncomment `mainWindow.loadURL('file://' + path.join(__dirname, 'index.html'));` in order to run correctly
+
+8. Build the Electron app
    ```sh
    npm run dist
    ```
