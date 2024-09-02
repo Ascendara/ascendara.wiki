@@ -1,5 +1,3 @@
-# Ascendara Website Assests
-
 > Ascendara's website uses different assets from codepen.io. Here you can find all the assets used, including the template used for the site.
 
 ## Ascendara HTML Template
