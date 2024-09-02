@@ -14,7 +14,7 @@
 1. Open the directory in VSCode or use command prompt
 2. Run the start script to concurrently run electron and vite
     ```sh
-    npm run dev
+    npm run start
     ```
 
 # Building Ascendara
