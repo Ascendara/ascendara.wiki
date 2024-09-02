@@ -1,6 +1,6 @@
 # What is Ascendara?
 Ascendara it a application which aims to eliminate the hassle of extracting, file locations, and confusion of downloading games off the internet.
-It is completely coded by tago (me) and features a game search, download manager, game handler, and so much more. The project is completely open source but you can download the most recent and stable one at [https://ascendara.app/](https://ascendara.app/)
+It is completely coded by [tago (me)](https://tago.works/) and features a game search, download manager, game handler, and so much more. The project is completely open source but you can download the most recent and stable one at [https://ascendara.app/](https://ascendara.app/)
 
 ## Main Features
 Some of Ascendara's key features include:
@@ -12,7 +12,7 @@ Some of Ascendara's key features include:
 * Automatically handle game libraries that aren't installed
 
 ## Getting started
-**I highly recommend you to download the installer from[Ascendara's website](https://ascendara.app/) to use all of its latest features**
+**I highly recommend you to download the installer from [Ascendara's website](https://ascendara.app/) to use all of its latest features**
 ### Building the app
 1. Build the React app
     ```sh
