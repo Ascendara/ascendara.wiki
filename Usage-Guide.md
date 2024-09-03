@@ -17,7 +17,7 @@ These are basic game runtime libraries that most games will need in order to run
 The first menu you will be in when loading Ascendara, is the game search. Here you have a massive library of over 2000 games all waiting for download.
  
 ## Seamless Downloads
-Seamless downloads will have the fast forward icon. If enabled in settings all games with this icon does not require a CAPTCHA verification and will seamlessly start downloading.
+Seamless downloads will have the fast forward icon. If enabled in settings, all games with this icon do not require a CAPTCHA verification and will seamlessly start downloading in your library.
 
 ## All other games
 To install any other game, you will have to do a few steps. If you have the [Ascendara Download Blocker](https://ascendara.app/extension) chrome extension you:
@@ -35,6 +35,7 @@ Although there are a few steps do downloading a game, it is very simple and Asce
 5. Hit CTRL+J to open your downloads
 6. Copy the link that the browser started downloading
 7. Paste the link in the input below and start the download
+
 You can view all your downloading or downloaded games in the games library (controller icon on the top left)
 
 # Managing Your Installed Games
