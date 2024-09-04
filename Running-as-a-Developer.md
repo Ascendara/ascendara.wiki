@@ -28,7 +28,7 @@ UI development.
 
 2. In `src/dist`, move the 2 files in the 'assets' directory into the parent directory, along with the index.
 
-3. In index.html file of the built react app, you will see "assets/index-######.css", and "assets/index-######.js". Simply remove the "assets/" in both areas, leaving just the file name.
+3. In index.html file of the built react app, you will see "assets/index-########.css", and "assets/index-########.js". Simply remove the "assets/" in both areas, leaving just the file name. "########" being a random string of characters and numbers.
 
 4. Move all files in `src/dist` into the `build` directory, along with the preload.js and main.js
 
