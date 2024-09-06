@@ -15,7 +15,12 @@ These are basic game runtime libraries that most games will need in order to run
 
 # Game Search
 The first menu you will be in when loading Ascendara, is the game search. Here you have a massive library of over 2000 games all waiting for download.
- 
+
+## Badges & Icons
+Some games may have an ONLINE or ALL-DLC badge, these indicate whether the game has online-fix multiplayer capabilities and/or all DLC's included a game.
+
+The light blue checkmark lets others know the game has been downloaded before and works. You can contribute to this by "Trusting a Game" before downloading (if you're updating a game) or after downloading.
+
 ## Seamless Downloads
 Seamless downloads will have the fast forward icon. If enabled in settings, all games with this icon do not require a CAPTCHA verification and will seamlessly start downloading in your library.
 
