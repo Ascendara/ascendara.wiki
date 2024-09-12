@@ -19,7 +19,7 @@ The first menu you will be in when loading Ascendara, is the game search. Here y
 ## Badges & Icons
 Some games may have an ONLINE or ALL-DLC badge, these indicate whether the game has online-fix multiplayer capabilities and/or all DLC's included a game.
 
-The light blue checkmark lets others know the game has been downloaded before and works. You can contribute to this by "Trusting a Game" before downloading (if you're updating a game) or after downloading.
+The light blue checkmark lets others know the game has been downloaded before and works. You can see how many people trust the game by hovering over the icon. Trust a game by clicking on options (three vertical dots) on a game in your library.
 
 ## Seamless Downloads
 Seamless downloads will have the fast forward icon. If enabled in settings, all games with this icon do not require a CAPTCHA verification and will seamlessly start downloading in your library.
@@ -45,6 +45,7 @@ You can view all your downloading or downloaded games in the games library (cont
 
 # Managing Your Installed Games
 Once installed, you can launch any of your games directly from Ascendara. By going to the games library, you will see all the games you have installed. The big green PLAY button will launch the games, but there's a couple of other things you can do as well. Clicking the three dots or the actions button will reveal a couple of actions. You can uninstall the game, change the executing file, or open the directory in explorer.
+
 ## Adding Your Own Games to the Library
 If you want to, you can add your own games to the library for ease of use. Clicking the plus icon next to the "Your Library" header will pop up a interface for you to put basic information about the game and the exe for the game. After you add a game you can run it in the same Library. Using the action "Remove from Library" will do just that, and not delete any files of the game.
 
