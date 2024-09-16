@@ -7,12 +7,12 @@ Some of Ascendara's key features include:
 * Clean/Minimal UI
 * Constant Updates
 * Download Manager
-* 2,000+ Game Library (as of 9/1/24)
+* 2,500+ Game Library (as of 9/16/24)
 * Discord Rich Presence
 * Automatically handle game libraries that aren't installed
 
 ## Getting started
-**I highly recommend you to download the installer from [Ascendara's website](https://ascendara.app/) to use all of its latest features**
+**I highly recommend you to download the installer from [Ascendara's website](https://ascendara.app/) to use the latest stable version of Ascendara**
 ### Building the app
 1. Clone the repository
     ```sh
