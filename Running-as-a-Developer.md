@@ -10,6 +10,8 @@
     ```sh
     npm install -r
     ```
+3. Replace the browsing page, `src/browsing.jsx`, with the developer browsing page template found in the repository at `readme/Browsing - 0.0.0.jsx`
+   
 
 # Run Live Developer Preview (Vite)
 1. Open the directory in VSCode or use command prompt
