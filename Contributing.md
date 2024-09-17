@@ -11,7 +11,7 @@ Ascendara is built with the power of community contributions. You can start by j
 ## Explore the GitHub Repository
 Ascendara is open-source! You can access the full codebase on our GitHub repository. Whether you're interested in fixing bugs, implementing new features, or suggesting changes, this is the best place to get started.
 
-Check out the issues section for tasks that need attention, and feel free to submit pull requests if you make any improvements. Contributions, no matter how big or small, are always appreciated. [Visit issues Here](https://github.com/tagoWorks/ascendara/issues)
+Check out the issues section for tasks that need attention, and feel free to submit pull requests if you make any improvements. Contributions, no matter how big or small, are always appreciated. [Visit issues here.](https://github.com/tagoWorks/ascendara/issues)
 
 # [Running Ascendara as a Developer](https://github.com/tagoWorks/ascendara/wiki/Running-as-a-Developer)
 > Check the wiki page to go fully in depth
