@@ -1,5 +1,3 @@
-> The Ascendara API is private for now. Please contact tago if you're trying to contribute in order to obtain the key. For now, game browsing will not function properly. In `Browsing.jsx` replace the API fetch link "https://api.ascendara.app/json/games" with "https://api.ascendara.app/developer/json/games" and remove any fetches for "getToken" or "token" in the code, and any headers that are attached to API fetches. Or you can use the developer browsing component in the [`readme`](https://github.com/tagoWorks/ascendara/blob/main/readme) source directory with this process already completed. This will give you fake games for UI development.
-
 # Download the Source Files
 1. Clone the repository
     ```sh
@@ -10,8 +8,6 @@
     ```sh
     npm install -r
     ```
-3. Replace the browsing page, `src/browsing.jsx`, with the developer browsing page template found in the repository at `readme/Browsing - 0.0.0.jsx`
-   
 
 # Run Live Developer Preview (Vite)
 1. Open the directory in VSCode or use command prompt
