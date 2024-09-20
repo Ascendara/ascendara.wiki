@@ -26,7 +26,6 @@ Check out the issues section for tasks that need attention, and feel free to sub
     ```sh
     npm install -r
     ```
-3. Replace the browsing page, `src/browsing.jsx`, with the developer browsing page template found in the repository at `readme/Browsing - 0.0.0.jsx`
 
 # Run Live Developer Preview (Vite)
 1. Open the directory in VSCode or use command prompt
@@ -56,7 +55,7 @@ Check out the issues section for tasks that need attention, and feel free to sub
 - [x] Move tabs to the top left
 - [ ] ~Make seperate library, downloads, and browse~
 - [x] Add your own games
-- [ ] Create Public API Keys for accounts
+- [ ] ~Create Public API Keys for accounts~
 - [ ] Create Retry Download & Extract
 - [ ] Add mulitple checks to alert if antivirus ruined a operation
 - [ ] Add older game versions
