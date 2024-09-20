@@ -34,7 +34,6 @@ Check out the issues section for tasks that need attention, and feel free to sub
     npm run start
     ```
 
-
 # Development Roadmap
 > These are features planned for future versions to Ascendara, remember some may change or be removed over time. Contributing by helping implement these features or suggesting your own will support Ascendara's growth and benefit the community
 
@@ -55,7 +54,7 @@ Check out the issues section for tasks that need attention, and feel free to sub
 - [x] Move tabs to the top left
 - [ ] ~Make seperate library, downloads, and browse~
 - [x] Add your own games
-- [ ] ~Create Public API Keys for accounts~
+- [x] Create Public API
 - [ ] Create Retry Download & Extract
 - [ ] Add mulitple checks to alert if antivirus ruined a operation
 - [ ] Add older game versions
