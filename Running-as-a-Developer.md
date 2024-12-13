@@ -15,8 +15,18 @@
     ```sh
     npm run start
     ```
+# Build Ascendara from source to EXED
+1. Run the distribution command
+    ```sh
+    npm run dist
+    ```
+    This will build the app using the `execute.py` file, which will build the react app then the electron app.
 
-# Building Ascendara
+2. View your files in the `dist/` directory
+
+
+
+# Building Ascendara Manually
 1. Build the React app
     ```sh
     npm run build
@@ -33,7 +43,7 @@
 
 6. Build the Electron app
    ```sh
-   npm run dist
+   npm run buildwithelectron
    ```
 
 # Developer Tools
