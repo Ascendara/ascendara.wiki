@@ -45,9 +45,3 @@
    ```sh
    npm run buildwithelectron
    ```
-
-# Developer Tools
-If you open settings and click F5, a few developer tools will show. This is what they do:
-* **Open local directory:** Opens the directory where the Ascendara files are
-* **Delete timestamp File:** Deletes the file indicating you've ran Ascendara before (to show welcome modals)
-* **Hide development warning modal:** Hide the developer warning modal when loading the page
