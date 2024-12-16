@@ -42,17 +42,16 @@ Check out the issues section for tasks that need attention, and feel free to sub
 - [x] Make game searches less harsh
 - [ ] ~Show recent games~
 - [ ] Storage information ontop of games library
-- [ ] Theme settings
-- [ ] Add different filtering options
+- [x] Theme settings
+- [x] Add different filtering options
 - [ ] Add total time played
 - [x] Add tooltips
 - [x] Populate pages
 - [ ] Add notifications for games status
-- [ ] ~Small undisturbing advertisments~
 - [ ] Add different sources
 - [x] Welcome to app screens/info
 - [x] Move tabs to the top left
-- [ ] ~Make seperate library, downloads, and browse~
+- [x] Make seperate library, downloads, and browse~
 - [x] Add your own games
 - [x] Create Public API
 - [ ] Create Retry Download & Extract
