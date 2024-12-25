@@ -33,28 +33,3 @@ Check out the issues section for tasks that need attention, and feel free to sub
     ```sh
     npm run start
     ```
-
-# Development Roadmap
-> These are features planned for future versions to Ascendara, remember some may change or be removed over time. Contributing by helping implement these features or suggesting your own will support Ascendara's growth and benefit the community
-
-- [ ] Auto create shortcuts
-- [x] Add news section
-- [x] Make game searches less harsh
-- [ ] ~Show recent games~
-- [ ] Storage information ontop of games library
-- [x] Theme settings
-- [x] Add different filtering options
-- [ ] Add total time played
-- [x] Add tooltips
-- [x] Populate pages
-- [ ] Add notifications for games status
-- [ ] Add different sources
-- [x] Welcome to app screens/info
-- [x] Move tabs to the top left
-- [x] Make seperate library, downloads, and browse~
-- [x] Add your own games
-- [x] Create Public API
-- [ ] Create Retry Download & Extract
-- [ ] Add mulitple checks to alert if antivirus ruined a operation
-- [ ] Add older game versions
-- [x] Sort by popularity
