@@ -22,7 +22,8 @@ In order to run Ascendara from source, there are a couple of different programs 
 
 # Run Live Developer Preview (Vite)
 1. Open the directory in VSCode or use command prompt
-2. Run the start script to concurrently run electron and Vite
+2. In the `build/main.js` file, change isDev to equal true
+3. Run the start script to concurrently run electron and Vite
     ```sh
     npm run start
     ```
