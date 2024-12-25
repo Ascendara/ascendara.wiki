@@ -1,3 +1,14 @@
+# Install the prerequisites onto your computer
+In order to run Ascendara from source, there are a couple of different programs you need to have installed on your computer:
+* Node.js - Required for npm and the JavaScript runtime
+    * Version 18 or higher recommended
+* Python - Required for build scripts
+    * Python 3.x (the build process uses execute.py)
+* Windows Build Tools - Since this is a Windows application
+    * Visual Studio Build Tools with Windows SDK
+    * This is needed for native dependencies like diskusage and electron-related builds
+* Git - For cloning the repository
+
 # Download the Source Files
 1. Clone the repository
     ```sh
@@ -15,7 +26,8 @@
     ```sh
     npm run start
     ```
-# Build Ascendara from source to EXED
+
+# Build Ascendara from source to EXE
 1. Run the distribution command
     ```sh
     npm run dist
@@ -23,7 +35,6 @@
     This will build the app using the `execute.py` file, which will build the react app then the electron app.
 
 2. View your files in the `dist/` directory
-
 
 
 # Building Ascendara Manually
